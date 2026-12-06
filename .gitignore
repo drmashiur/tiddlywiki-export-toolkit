@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+dist/
+build/
+*.egg-info/
+.DS_Store
+# Real exported wikis and backup files should never be committed.
+personal-wiki*.html
+wiki-backup*.html

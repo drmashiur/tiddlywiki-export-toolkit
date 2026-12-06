@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tiddlywiki-export-toolkit"
+version = "0.1.0"
+description = "Offline export of TiddlyWiki Classic and TW5 content to portable formats"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Mashiur Rahman" }]
+dependencies = []
+
+[project.scripts]
+tiddly-export = "tiddly_export.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
